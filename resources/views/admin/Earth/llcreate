@@ -1,0 +1,99 @@
+<h1 class="text-2xl font-semibold mt-12 mb-6 text-blue-600">Qeybta Markhaatiyaasha</h1>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    
+    <!-- First Witness -->
+     <h1>markhaatiga koowaad</h1>
+    <div class="w-full md:w-80">
+        <x-input-label for="FirstWitnessName" :value="__('First Witness Name')" />
+        <x-text-input id="FirstWitnessName" name="FirstWitnessName" type="text" class="mt-1 block w-full p-3 border rounded-lg shadow-md focus:outline-none focus:ring-2 focus:ring-blue-400" value="{{ old('FirstWitnessName') }}" />
+        <x-input-error class="mt-2" :messages="$errors->get('FirstWitnessName')" />
+    </div>
+
+    <div class="w-full md:w-80">
+        <x-input-label for="FirstWitnessPhone" :value="__('First Witness Phone')" />
+        <x-text-input id="FirstWitnessPhone" name="FirstWitnessPhone" type="text" class="mt-1 block w-full p-3 border rounded-lg shadow-md focus:outline-none focus:ring-2 focus:ring-blue-400" value="{{ old('FirstWitnessPhone') }}" />
+        <x-input-error class="mt-2" :messages="$errors->get('FirstWitnessPhone')" />
+    </div>
+
+    <div class="w-full md:w-80">
+        <x-input-label for="firtsWitnessImage" :value="__('First Witness Image')" />
+        <x-text-input id="firtsWitnessImage" name="firtsWitnessImage" type="file" class="mt-1 block w-full p-3 border rounded-lg shadow-md focus:outline-none focus:ring-2 focus:ring-blue-400" value="{{ old('firtsWitnessImage') }}" />
+        <x-input-error class="mt-2" :messages="$errors->get('firtsWitnessImage')" />
+    </div>
+    <div class="w-full md:w-80">
+        <x-input-label for="FirstWitnessAddress" :value="__('First Witness Address')" />
+        <x-text-input id="FirstWitnessAddress" name="FirstWitnessAddress" type="text" class="mt-1 block w-full p-3 border rounded-lg shadow-md focus:outline-none focus:ring-2 focus:ring-blue-400" value="{{ old('FirstWitnessAddress') }}" />
+        <x-input-error class="mt-2" :messages="$errors->get('FirstWitnessAddress')" />
+    </div>
+    <div class="w-full md:w-80">
+        <x-input-label for="FirstWitnessDocument" :value="__('First Witness Document')" />
+        <x-text-input id="FirstWitnessDocument" name="FirstWitnessDocument" type="text" class="mt-1 block w-full p-3 border rounded-lg shadow-md focus:outline-none focus:ring-2 focus:ring-blue-400" value="{{ old('FirstWitnessDocument') }}" />
+        <x-input-error class="mt-2" :messages="$errors->get('FirstWitnessDocument')" />
+    </div>
+
+    <!-- Second Witness -->
+     <h1>markhaatiga labaad</h1>
+    <div class="w-full md:w-80">
+        <x-input-label for="SecondWitnessName" :value="__('Second Witness Name')" />
+        <x-text-input id="SecondWitnessName" name="SecondWitnessName" type="text" class="mt-1 block w-full p-3 border rounded-lg shadow-md focus:outline-none focus:ring-2 focus:ring-blue-400" value="{{ old('SecondWitnessName') }}" />
+        <x-input-error class="mt-2" :messages="$errors->get('SecondWitnessName')" />
+    </div>
+
+    <div class="w-full md:w-80">
+        <x-input-label for="SecondWitnessPhone" :value="__('Second Witness Phone')" />
+        <x-text-input id="SecondWitnessPhone" name="SecondWitnessPhone" type="text" class="mt-1 block w-full p-3 border rounded-lg shadow-md focus:outline-none focus:ring-2 focus:ring-blue-400" value="{{ old('SecondWitnessPhone') }}" />
+        <x-input-error class="mt-2" :messages="$errors->get('SecondWitnessPhone')" />
+    </div>
+
+    <div class="w-full md:w-80">
+        <x-input-label for="secondWitnessImage" :value="__('Second Witness Image')" />
+        <x-text-input id="secondWitnessImage" name="secondWitnessImage" type="file" class="mt-1 block w-full p-3 border rounded-lg shadow-md focus:outline-none focus:ring-2 focus:ring-blue-400" value="{{ old('secondWitnessImage') }}" />
+        <x-input-error class="mt-2" :messages="$errors->get('secondWitnessImage')" />
+    </div>
+
+    <div class="w-full md:w-80">
+        <x-input-label for="SecondWitnessAddress" :value="__('Second Witness Address')" />
+        <x-text-input id="SecondWitnessAddress" name="SecondWitnessAddress" type="text" class="mt-1 block w-full p-3 border rounded-lg shadow-md focus:outline-none focus:ring-2 focus:ring-blue-400" value="{{ old('SecondWitnessAddress') }}" />
+        <x-input-error class="mt-2" :messages="$errors->get('SecondWitnessAddress')" />
+    </div>
+
+    <div class="w-full md:w-80">
+        <x-input-label for="SecondWitnessDocument" :value="__('Second Witness Document')" />
+        <x-text-input id="SecondWitnessDocument" name="SecondWitnessDocument" type="text" class="mt-1 block w-full p-3 border rounded-lg shadow-md focus:outline-none focus:ring-2 focus:ring-blue-400" value="{{ old('SecondWitnessDocument') }}" />
+        <x-input-error class="mt-2" :messages="$errors->get('SecondWitnessDocument')" />
+    </div>
+
+
+
+    <!-- Third Witness -->
+     <h1>markhaatiga saddexaad</h1>
+    <div class="w-full md:w-80">
+        <x-input-label for="ThirdWitnessName" :value="__('Third Witness Name')" />
+        <x-text-input id="ThirdWitnessName" name="ThirdWitnessName" type="text" class="mt-1 block w-full p-3 border rounded-lg shadow-md focus:outline-none focus:ring-2 focus:ring-blue-400" value="{{ old('ThirdWitnessName') }}" />
+        <x-input-error class="mt-2" :messages="$errors->get('ThirdWitnessName')" />
+    </div>
+
+    <div class="w-full md:w-80">
+        <x-input-label for="ThirdWitnessPhone" :value="__('Third Witness Phone')" />
+        <x-text-input id="ThirdWitnessPhone" name="ThirdWitnessPhone" type="text" class="mt-1 block w-full p-3 border rounded-lg shadow-md focus:outline-none focus:ring-2 focus:ring-blue-400" value="{{ old('ThirdWitnessPhone') }}" />
+        <x-input-error class="mt-2" :messages="$errors->get('ThirdWitnessPhone')" />
+    </div>
+
+    <div class="w-full md:w-80">
+        <x-input-label for="thirdWitnessImage" :value="__('Third Witness Image')" />
+        <x-text-input id="thirdWitnessImage" name="thirdWitnessImage" type="file" class="mt-1 block w-full p-3 border rounded-lg shadow-md focus:outline-none focus:ring-2 focus:ring-blue-400" value="{{ old('thirdWitnessImage') }}" />
+        <x-input-error class="mt-2" :messages="$errors->get('thirdWitnessImage')" />
+    </div>
+
+    <div class="w-full md:w-80">
+        <x-input-label for="ThirdWitnessAddress" :value="__('Third Witness Address')" />
+        <x-text-input id="ThirdWitnessAddress" name="ThirdWitnessAddress" type="text" class="mt-1 block w-full p-3 border rounded-lg shadow-md focus:outline-none focus:ring-2 focus:ring-blue-400" value="{{ old('ThirdWitnessAddress') }}" />
+        <x-input-error class="mt-2" :messages="$errors->get('ThirdWitnessAddress')" />
+    </div>
+
+    <div class="w-full md:w-80">
+        <x-input-label for="ThirdWitnessDocument" :value="__('Third Witness Document')" />
+        <x-text-input id="ThirdWitnessDocument" name="ThirdWitnessDocument" type="text" class="mt-1 block w-full p-3 border rounded-lg shadow-md focus:outline-none focus:ring-2 focus:ring-blue-400" value="{{ old('ThirdWitnessDocument') }}" />
+        <x-input-error class="mt-2" :messages="$errors->get('ThirdWitnessDocument')" />
+    </div>
+</div>

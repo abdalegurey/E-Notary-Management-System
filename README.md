@@ -16,11 +16,11 @@
 ---
 
 
-## 🛠️ Tech Stack
+## 🧱 Tech Stack
 
-| Frontend         | Backend       | Security           | Styling        |
-|------------------|---------------|---------------------|----------------|
-| HTML, Tailwind   | Laravel (PHP) | Laravel Sanctum/Auth| TailwindCSS    |
+| Frontend     | Backend     | Styling        | Features                  |
+|--------------|-------------|----------------|----------------------------|
+| JS           | Laravel     | TailwindCSS    | Auth, Roles, Document Gen |
 
 ---
 
